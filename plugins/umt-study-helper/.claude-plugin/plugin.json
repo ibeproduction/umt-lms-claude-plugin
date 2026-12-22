@@ -1,0 +1,17 @@
+{
+  "name": "umt-study-helper",
+  "displayName": "UMT Study Helper (Unofficial)",
+  "version": "1.0.0",
+  "description": "Study help for UMT students: turn LMS pages, screenshots and files you share into deadline lists, weekly plans, assignment breakdowns and exam revision. Student-made; not run or endorsed by UMT.",
+  "author": {
+    "name": "Ibrahim Asim"
+  },
+  "repository": "https://github.com/ibeproduction/umt-lms-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "student",
+    "study",
+    "university",
+    "revision"
+  ]
+}

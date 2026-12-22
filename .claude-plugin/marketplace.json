@@ -6,8 +6,13 @@
   "description": "Unofficial, student-made plugins for UMT students",
   "plugins": [
     {
+      "name": "umt-study-helper",
+      "source": "./plugins/umt-study-helper",
+      "description": "Study help for UMT students: turn LMS pages, screenshots and files you share into deadline lists, weekly plans, assignment breakdowns and exam revision. Student-made; not run or endorsed by UMT."
+    },
+    {
       "name": "umt-lms-unofficial",
-      "source": "./",
+      "source": "./plugins/umt-lms-unofficial",
       "description": "See your UMT LMS courses, deadlines, grades and files in Claude, with help for weekly plans and exam revision. Student-made; not run or endorsed by UMT."
     }
   ]
