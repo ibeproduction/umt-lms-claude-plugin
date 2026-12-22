@@ -1,0 +1,14 @@
+{
+  "name": "umt-lms-unofficial-plugins",
+  "owner": {
+    "name": "Ibrahim Asim"
+  },
+  "description": "Unofficial, student-made plugins for UMT students",
+  "plugins": [
+    {
+      "name": "umt-lms-unofficial",
+      "source": "./",
+      "description": "See your UMT LMS courses, deadlines, grades and files in Claude, with help for weekly plans and exam revision. Student-made; not run or endorsed by UMT."
+    }
+  ]
+}

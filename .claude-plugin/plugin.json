@@ -1,0 +1,42 @@
+{
+  "name": "umt-lms-unofficial",
+  "displayName": "UMT LMS Helper (Unofficial)",
+  "version": "1.0.0",
+  "description": "See your UMT LMS courses, deadlines, grades and files in Claude, with help for weekly plans and exam revision. Student-made; not run or endorsed by UMT.",
+  "author": {
+    "name": "Ibrahim Asim"
+  },
+  "license": "MIT",
+  "keywords": [
+    "student",
+    "lms",
+    "moodle",
+    "study"
+  ],
+  "userConfig": {
+    "username": {
+      "type": "string",
+      "title": "UMT LMS username",
+      "description": "The same one you use at lms.umt.edu.pk",
+      "required": false,
+      "default": ""
+    },
+    "password": {
+      "type": "string",
+      "title": "UMT LMS password",
+      "description": "Sent only to lms.umt.edu.pk. Leave empty if you use a key.",
+      "required": false,
+      "default": "",
+      "sensitive": true
+    },
+    "token": {
+      "type": "string",
+      "title": "Mobile web service key (optional)",
+      "description": "Use this instead of a password if you have one.",
+      "required": false,
+      "default": "",
+      "sensitive": true
+    }
+  },
+  "repository": "https://github.com/ibeproduction/umt-lms-claude-plugin"
+}

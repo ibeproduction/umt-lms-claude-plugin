@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "umt-lms": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/index.mjs"
+      ],
+      "env": {
+        "UMT_USERNAME": "${user_config.username}",
+        "UMT_PASSWORD": "${user_config.password}",
+        "UMT_TOKEN": "${user_config.token}"
+      }
+    }
+  }
+}
