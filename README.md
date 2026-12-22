@@ -4,8 +4,8 @@ Student-made Claude plugins for students at the University of Management and Tec
 
 | Plugin | What it does | Where it works |
 | --- | --- | --- |
-| [UMT Study Helper](plugins/umt-study-helper) | Plans, assignment breakdowns and revision from pages and files you share. Runs no programs. | Claude on web, desktop and phone, and Claude Code |
-| [UMT LMS Helper](plugins/umt-lms-unofficial) | The same help, plus live courses, deadlines and grades from your own LMS account. Runs a small program on your computer. | Live data in Claude Code; study help elsewhere |
+| [UMT Study Helper](plugins/umt-study-helper) | Reads your LMS through your own signed-in browser, or from pages you share, for plans, assignment breakdowns and revision. Runs no programs. | Live LMS wherever a browser is connected to Claude; shared pages everywhere |
+| [UMT LMS Helper](plugins/umt-lms-unofficial) | Reads courses, deadlines and grades directly through Moodle's app service. Runs a small program on your computer. | Live data in Claude Code; study help elsewhere |
 
 Install one of them, not both.
 

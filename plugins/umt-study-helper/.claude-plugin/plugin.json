@@ -1,8 +1,8 @@
 {
   "name": "umt-study-helper",
   "displayName": "UMT Study Helper (Unofficial)",
-  "version": "1.0.0",
-  "description": "Study help for UMT students: turn LMS pages, screenshots and files you share into deadline lists, weekly plans, assignment breakdowns and exam revision. Student-made; not run or endorsed by UMT.",
+  "version": "1.1.0",
+  "description": "Reads your UMT LMS through your own signed-in browser, or from pages you share, and builds deadline lists, weekly plans, assignment breakdowns and exam revision. Student-made; not run or endorsed by UMT.",
   "author": {
     "name": "Ibrahim Asim"
   },

@@ -8,7 +8,7 @@
     {
       "name": "umt-study-helper",
       "source": "./plugins/umt-study-helper",
-      "description": "Study help for UMT students: turn LMS pages, screenshots and files you share into deadline lists, weekly plans, assignment breakdowns and exam revision. Student-made; not run or endorsed by UMT."
+      "description": "Reads your UMT LMS through your own signed-in browser, or from pages you share, and builds deadline lists, weekly plans, assignment breakdowns and exam revision. Student-made; not run or endorsed by UMT."
     },
     {
       "name": "umt-lms-unofficial",
